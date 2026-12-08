@@ -263,6 +263,7 @@
 ### Terminal
 
 - [iTerm 2](https://www.iterm2.com/) - A terminal emulator. [![Open-Source Software][OSS Icon]](https://github.com/gnachman/iTerm2) ![Freeware][Freeware Icon]
+- [Muxius](https://muxius.com) - Native Swift macOS tmux and SSH workspace with AI CLI lifecycle hooks and an optional E2EE iOS/Android companion. ![Freeware][Freeware Icon]
 
 
 ### Utilities
